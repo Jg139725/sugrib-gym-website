@@ -1,0 +1,30 @@
+SUGRIB GYM – NEUE WEBSEITE
+==========================
+
+Hochladen
+---------
+Den kompletten Ordner auf einen Webspace MIT PHP hochladen
+(z. B. IONOS, Strato, all-inkl, Hetzner Webhosting; einfache Pakete reichen).
+Reine Baukästen wie Jimdo, Wix oder GitHub Pages führen kein PHP aus.
+
+Kontaktformular einrichten (kontakt.php)
+----------------------------------------
+Oben in kontakt.php stehen die Einstellungen:
+
+  EMPFAENGER  – wohin die Anfragen gehen (jetzt: sugribgym@yahoo.de)
+  ABSENDER    – MUSS eine Adresse der eigenen Domain sein,
+                z. B. kontakt@muaythai-sugrib.de. Diese Adresse beim Hoster
+                anlegen (oder zumindest erlauben), sonst landen die Mails
+                im Spam oder werden gar nicht zugestellt.
+
+Nach dem Hochladen einmal selbst eine Testanfrage schicken und auch
+im Spam-Ordner nachsehen.
+
+Schutz eingebaut: Pflichtfelder, Datenschutz-Häkchen, unsichtbares
+Honeypot-Feld gegen Bots, Mindestzeit beim Ausfüllen, max. 5 Anfragen
+pro Stunde und Besucher. Es wird nichts in einer Datenbank gespeichert.
+
+Vor dem Livegang
+----------------
+- datenschutz.html: vollständige Datenschutzerklärung einfügen
+  (Hoster, Google Fonts, YouTube, Kontaktformular).

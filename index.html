@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sugrib Gym Kaufbeuren – Muay Thai, Kickboxen & Fitness im Allgäu</title>
+<meta name="description" content="Muay Thai, Kickboxen, Fitness-Kickboxen, Athletic Circle Fit und Kinderkurse in Kaufbeuren. Headcoach Markus Lang – über 30 Jahre Erfahrung. Jetzt Probetraining vereinbaren.">
+<link rel="icon" href="img/favicon.png">
+<meta property="og:title" content="Sugrib Gym – Muay Thai im Allgäu">
+<meta property="og:description" content="Muay Thai, Kickboxen, Fitness und Kids-Kurse in Kaufbeuren. Über 30 Jahre Erfahrung.">
+<meta property="og:image" content="img/hero-kampf.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SportsActivityLocation","name":"Muay Thai Sugrib Gym Allgäu","image":"img/hero-kampf.jpg",
+"address":{"@type":"PostalAddress","streetAddress":"Füssener Str. 36","postalCode":"87600","addressLocality":"Kaufbeuren","addressCountry":"DE"},
+"telephone":"+491712813760","email":"sugribgym@yahoo.de","url":"https://www.muaythai-sugrib.de/"}
+</script>
+<style>
+:root{
+  --black:#0b0b0c; --ink:#151517; --ink-2:#1d1d20; --line:#2a2a2e;
+  --bone:#f2ede4; --muted:#a19d96; --red:#d4232f; --red-dark:#a5161f; --gold:#e3b04b;
+  --radius:14px; --max:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Inter,system-ui,sans-serif;background:var(--black);color:var(--bone);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+p,b,a,h2,h3{overflow-wrap:break-word}
+.contact>*,.kids-grid>*,form>*,.two>*,.coach>*,.head>*{min-width:0}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+h1,h2,h3,.display{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em;line-height:1.02}
+h2{font-size:clamp(2.4rem,5.5vw,4.2rem)}
+h3{font-size:1.6rem}
+.eyebrow{font-size:.8rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--red);display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.eyebrow::before{content:"";width:28px;height:2px;background:var(--red)}
+.lead{font-size:1.15rem;color:#d8d3ca;max-width:620px}
+section{padding:110px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:.95rem;border:2px solid transparent;transition:.2s;cursor:pointer;font-family:inherit}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-dark);transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(242,237,228,.35);color:var(--bone);background:transparent}
+.btn-ghost:hover{border-color:var(--bone);background:rgba(255,255,255,.06)}
+
+/* NAV */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.nav.scrolled{background:rgba(11,11,12,.92);backdrop-filter:blur(10px);border-color:var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:46px;height:46px;border-radius:50%;border:2px solid var(--red)}
+.brand span{font-family:Anton,sans-serif;font-size:1.35rem;letter-spacing:.04em;text-transform:uppercase}
+.brand small{display:block;font-family:Inter;font-size:.68rem;letter-spacing:.2em;color:var(--muted);margin-top:-2px}
+.nav ul{display:flex;gap:28px;list-style:none;align-items:center}
+.nav ul a{text-decoration:none;font-weight:500;font-size:.92rem;opacity:.85}
+.nav ul a:hover{opacity:1;color:var(--red)}
+.nav .btn{padding:11px 20px}
+.burger{display:none;background:none;border:0;color:var(--bone);cursor:pointer;padding:8px}
+.burger span{display:block;width:26px;height:2px;background:currentColor;margin:6px 0;transition:.3s}
+@media (max-width:960px){
+  .burger{display:block}
+  .nav ul{position:fixed;top:76px;left:0;right:0;flex-direction:column;background:var(--black);padding:24px;gap:18px;border-bottom:1px solid var(--line);transform:translateY(-130%);transition:transform .35s}
+  .nav.open ul{transform:none}
+  .nav ul a{font-size:1.1rem}
+}
+
+/* HERO */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;padding:140px 0 70px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url(img/hero-kampf.jpg) center 30%/cover no-repeat;transform:scale(1.05)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.55) 0%,rgba(11,11,12,.35) 35%,rgba(11,11,12,.92) 82%,var(--black) 100%),linear-gradient(90deg,rgba(11,11,12,.8),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero h1{font-size:clamp(3.4rem,10vw,8.5rem);margin-bottom:24px}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero .lead{margin-bottom:36px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);margin-top:70px;border-top:1px solid rgba(242,237,228,.18)}
+.fact{padding:22px 20px 0 0}
+.fact b{font-family:Anton,sans-serif;font-weight:400;font-size:2.4rem;display:block;line-height:1}
+.fact span{font-size:.85rem;color:var(--muted)}
+@media (max-width:720px){.facts{grid-template-columns:repeat(2,1fr)}.fact b{font-size:2rem}}
+
+/* MARQUEE */
+.marquee{background:var(--red);overflow:hidden;white-space:nowrap;padding:14px 0}
+.marquee div{display:inline-block;animation:scroll 30s linear infinite;font-family:Anton,sans-serif;font-size:1.3rem;text-transform:uppercase;letter-spacing:.06em}
+.marquee i{font-style:normal;margin:0 22px;opacity:.6}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* KURSE */
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:54px;flex-wrap:wrap}
+.courses{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.course{grid-column:span 4;background:var(--ink);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.course:hover{border-color:#444;transform:translateY(-4px)}
+.course.big{grid-column:span 6}
+.course figure{aspect-ratio:16/9;overflow:hidden;background:#222}
+.course figure img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.course:hover figure img{transform:scale(1.05)}
+.course .body{padding:26px;display:flex;flex-direction:column;gap:12px;flex:1}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:rgba(212,35,47,.15);color:#ff6b74;align-self:flex-start}
+.tag.green{background:rgba(112,200,90,.14);color:#93dc7d}
+.tag.blue{background:rgba(60,150,255,.15);color:#7cb8ff}
+.tag.gold{background:rgba(227,176,75,.15);color:var(--gold)}
+.course p{color:#c9c4bb;font-size:.96rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.chips span{font-size:.78rem;border:1px solid var(--line);padding:4px 10px;border-radius:999px;color:var(--muted)}
+.course .when{font-size:.85rem;color:var(--bone);font-weight:600;border-top:1px solid var(--line);padding-top:14px;margin-top:6px}
+@media (max-width:960px){.course,.course.big{grid-column:span 6}}
+@media (max-width:640px){.course,.course.big{grid-column:span 12}}
+
+/* PLAN */
+#kursplan{background:var(--ink)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{background:transparent;border:1px solid var(--line);color:var(--bone);padding:9px 16px;border-radius:999px;font:500 .88rem Inter,sans-serif;cursor:pointer;transition:.2s}
+.filters button.active,.filters button:hover{background:var(--bone);color:var(--black);border-color:var(--bone)}
+.plan{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.day{background:var(--black);border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:10px}
+.day.today{border-color:var(--red);box-shadow:0 0 0 1px var(--red)}
+.day h4{font-family:Anton,sans-serif;font-weight:400;text-transform:uppercase;font-size:1.3rem;display:flex;justify-content:space-between;align-items:center}
+.day h4 small{font-family:Inter;font-size:.65rem;letter-spacing:.12em;background:var(--red);padding:3px 8px;border-radius:999px}
+.slot{border-radius:10px;padding:12px 14px;border-left:4px solid;background:var(--ink-2);transition:opacity .25s}
+.slot time{font-weight:700;font-size:.82rem;color:var(--muted);display:block}
+.slot b{font-weight:600;font-size:.98rem;display:block;line-height:1.3}
+.slot em{font-style:normal;font-size:.78rem;color:var(--muted)}
+.slot[data-cat=muaythai]{border-color:#3c96ff}
+.slot[data-cat=kickboxen]{border-color:var(--red)}
+.slot[data-cat=fitness]{border-color:#f1d33c}
+.slot[data-cat=kids]{border-color:#70c85a}
+.slot.dim{opacity:.18}
+.plan-note{margin-top:22px;display:flex;gap:24px;flex-wrap:wrap;color:var(--muted);font-size:.9rem;justify-content:space-between}
+.legend{display:flex;gap:18px;flex-wrap:wrap}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:7px;background:var(--c)}
+@media (max-width:960px){.plan{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.plan{grid-template-columns:1fr}}
+
+/* COACH */
+.coach{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;align-items:start}
+.coach-img{position:sticky;top:100px}
+.coach-img img{border-radius:var(--radius);width:100%;aspect-ratio:4/5;object-fit:cover;object-position:35% center}
+.coach-img .badge{position:absolute;right:-18px;bottom:30px;background:var(--red);padding:18px 22px;border-radius:12px;font-family:Anton,sans-serif;text-transform:uppercase;font-size:1.1rem;line-height:1.15;box-shadow:0 20px 40px rgba(0,0,0,.5)}
+.coach-img .badge b{font-size:2.6rem;font-weight:400;display:block}
+.coach h2{margin-bottom:20px}
+.coach .lead{margin-bottom:28px}
+.story{color:#c9c4bb;margin-bottom:34px;display:grid;gap:14px}
+.tabs{display:flex;gap:6px;border-bottom:1px solid var(--line);margin-bottom:22px;flex-wrap:wrap}
+.tabs button{background:none;border:0;color:var(--muted);font:600 .92rem Inter,sans-serif;padding:12px 14px;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button.active{color:var(--bone);border-color:var(--red)}
+.tabpanel{display:none;list-style:none}
+.tabpanel.active{display:grid;gap:2px}
+.tabpanel li{display:flex;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.97rem}
+.tabpanel li span{color:var(--red);font-weight:700;min-width:48px;font-size:.88rem;padding-top:1px}
+.mini-gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.mini-gallery figure{margin:0}
+.mini-gallery img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.mini-gallery figcaption{font-size:.78rem;color:var(--muted);margin-top:6px}
+@media (max-width:900px){.coach{grid-template-columns:1fr;gap:40px}.coach-img{position:relative;top:0}.coach-img .badge{right:14px}}
+
+/* KIDS */
+#kids{background:linear-gradient(180deg,var(--black),#101a10 60%,var(--black))}
+.kids-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center}
+.kids-photos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kids-photos img{border-radius:var(--radius);width:100%;height:100%;object-fit:cover}
+.kids-photos img:first-child{grid-column:span 2;aspect-ratio:16/10}
+.kids-photos img:not(:first-child){aspect-ratio:1}
+.programs{display:grid;gap:14px;margin-top:30px}
+.program{display:grid;grid-template-columns:auto 1fr;gap:18px;padding:20px;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:var(--radius)}
+.program .age{font-family:Anton,sans-serif;font-size:1.5rem;color:#93dc7d;min-width:72px;line-height:1.1}
+.program .age small{display:block;font-family:Inter;font-size:.7rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+.program h3{font-size:1.25rem;margin-bottom:4px}
+.program p{color:#c9c4bb;font-size:.93rem}
+.program .when{font-size:.84rem;font-weight:600;margin-top:6px;color:var(--bone)}
+.partner{display:flex;gap:16px;align-items:center;margin-top:24px;color:var(--muted);font-size:.88rem}
+.partner img{width:64px;height:64px;border-radius:50%;background:#fff}
+@media (max-width:900px){.kids-grid{grid-template-columns:1fr}}
+
+/* PT + MASSAGE */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{position:relative;border-radius:var(--radius);overflow:hidden;min-height:460px;display:flex;align-items:flex-end;padding:36px;border:1px solid var(--line)}
+.panel>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.panel::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,11,12,.2),rgba(11,11,12,.95) 70%);z-index:1}
+.panel .in{position:relative;z-index:2}
+.panel h3{font-size:2.2rem;margin:8px 0 12px}
+.panel ul{list-style:none;display:grid;gap:6px;margin:14px 0 22px;color:#d8d3ca}
+.panel li::before{content:"→ ";color:var(--red);font-weight:700}
+@media (max-width:860px){.duo{grid-template-columns:1fr}}
+
+/* PREISE */
+#preise{background:var(--ink)}
+.prices{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.price{background:var(--black);border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;display:flex;flex-direction:column}
+.price.hot{border-color:var(--red);position:relative}
+.price.hot::before{content:"Beliebt";position:absolute;top:-12px;left:26px;background:var(--red);font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+.price h3{font-size:1.5rem}
+.price .sub{color:var(--muted);font-size:.85rem;margin-bottom:22px}
+.price .row{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-top:1px solid var(--line);gap:12px}
+.price .row span{font-size:.92rem;color:#c9c4bb}
+.price .row b{font-family:Anton,sans-serif;font-weight:400;font-size:1.9rem;white-space:nowrap}
+.price .row b small{font-family:Inter;font-size:.72rem;color:var(--muted);font-weight:500}
+.price .btn{margin-top:auto;justify-content:center}
+.price .row:last-of-type{margin-bottom:24px}
+.price-note{margin-top:26px;color:var(--muted);font-size:.9rem;display:flex;gap:20px;flex-wrap:wrap}
+.price-note b{color:var(--bone)}
+@media (max-width:1000px){.prices{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.prices{grid-template-columns:1fr}}
+
+/* VIDEO */
+.videos{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.yt{position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;background:#111 center/cover;border:1px solid var(--line);cursor:pointer}
+.yt::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.55)}
+.yt .play{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:20px;z-index:1}
+.yt .play i{width:74px;height:74px;border-radius:50%;background:var(--red);display:grid;place-items:center;transition:.2s}
+.yt:hover .play i{transform:scale(1.08)}
+.yt .play i::after{content:"";border-left:22px solid #fff;border-top:13px solid transparent;border-bottom:13px solid transparent;margin-left:6px}
+.yt .play small{font-size:.75rem;color:#bbb;max-width:340px}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0;z-index:2}
+@media (max-width:760px){.videos{grid-template-columns:1fr}}
+
+/* KONTAKT */
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:60px}
+.info{display:grid;gap:22px;margin-top:34px}
+.info a,.info div{display:flex;gap:16px;align-items:flex-start;text-decoration:none}
+.info .ic{width:46px;height:46px;border-radius:12px;background:var(--ink-2);border:1px solid var(--line);display:grid;place-items:center;flex-shrink:0;color:var(--red)}
+.info small{display:block;color:var(--muted);font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
+.info b{font-weight:600;font-size:1.08rem}
+.downloads{margin-top:34px;padding:22px;border:1px dashed var(--line);border-radius:var(--radius);font-size:.92rem;color:#c9c4bb}
+.downloads a{color:var(--bone);font-weight:600}
+form{background:var(--ink);border:1px solid var(--line);border-radius:var(--radius);padding:34px;display:grid;gap:16px}
+form h3{font-size:1.8rem}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{border:1px solid var(--line);border-radius:999px;padding:9px 15px;font-size:.88rem;cursor:pointer;transition:.2s}
+.seg input:checked+label{background:var(--red);border-color:var(--red)}
+.field{display:grid;gap:6px}
+.field label{font-size:.82rem;color:var(--muted);font-weight:500}
+.field input,.field textarea,.field select{background:var(--black);border:1px solid var(--line);border-radius:10px;padding:13px 14px;color:var(--bone);font:inherit;font-size:.96rem;width:100%;min-width:0}
+.field input:focus,.field textarea:focus,.field select:focus{outline:2px solid var(--red);outline-offset:1px;border-color:transparent}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+form .hint{font-size:.78rem;color:var(--muted)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:.84rem;color:#c9c4bb;cursor:pointer;line-height:1.5}
+.consent input{width:20px;height:20px;accent-color:var(--red);flex-shrink:0;margin-top:1px}
+.field.err input,.consent.err span{outline:2px solid var(--red);outline-offset:2px;border-radius:6px}
+.form-msg{display:none;padding:14px 16px;border-radius:10px;font-size:.92rem}
+.form-msg.show{display:block}
+.form-msg.bad{background:rgba(212,35,47,.12);border:1px solid rgba(212,35,47,.5);color:#ffb3b8}
+.form-done{text-align:center;padding:40px 10px;display:grid;gap:14px;justify-items:center}
+.form-done .check{width:72px;height:72px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-size:2rem}
+.form-done p{color:#c9c4bb;max-width:380px}
+#fsubmit[disabled]{opacity:.6;cursor:wait;transform:none}
+@media (max-width:900px){form{padding:24px}.contact{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
+
+/* FOOTER */
+footer{border-top:1px solid var(--line);padding:50px 0 40px;color:var(--muted);font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:center}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
+footer a{text-decoration:none}
+footer a:hover{color:var(--bone)}
+
+/* mobile sticky cta */
+.sticky-cta{display:none}
+@media (max-width:700px){
+  section{padding:80px 0}
+  .sticky-cta{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:40;gap:8px;transform:translateY(150%);transition:.3s}
+  .sticky-cta.show{transform:none}
+  .sticky-cta a{flex:1;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.6)}
+  .sticky-cta .btn-ghost{background:var(--black)}
+}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.marquee div{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" class="brand"><img src="img/logo-badge.jpg" alt="Sugrib Gym Logo"><div><span>Sugrib Gym</span><small>MUAY THAI · ALLGÄU</small></div></a>
+    <ul id="menu">
+      <li><a href="#kurse">Kurse</a></li>
+      <li><a href="#kursplan">Kursplan</a></li>
+      <li><a href="#kids">Kids</a></li>
+      <li><a href="#coach">Headcoach</a></li>
+      <li><a href="#preise">Preise</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+      <li><a href="#kontakt" class="btn btn-red" data-topic="Probetraining">Probetraining</a></li>
+    </ul>
+    <button class="burger" id="burger" aria-label="Menü öffnen" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="wrap">
+    <p class="eyebrow">Kampfsportschule in Kaufbeuren</p>
+    <h1>Der Weg der<br><em>8 Gliedmaßen.</em></h1>
+    <p class="lead">Muay Thai, Kickboxen, Fitness und Kinderkurse im Sugrib Gym. Du trainierst bei Headcoach Markus Lang, ehemaligem Deutschen Meister und Landestrainer Bayern K-1. Hier sind Anfänger genauso willkommen wie Wettkämpfer.</p>
+    <div class="hero-ctas">
+      <a href="#kontakt" class="btn btn-red" data-topic="Probetraining">Probetraining vereinbaren →</a>
+      <a href="#kursplan" class="btn btn-ghost">Kursplan ansehen</a>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>30+</b><span>Jahre Erfahrung</span></div>
+      <div class="fact"><b>350 m²</b><span>Trainingsfläche</span></div>
+      <div class="fact"><b>24/7</b><span>Training mit eigener Chipkarte</span></div>
+      <div class="fact"><b>ab 4 J.</b><span>Kurse für Kinder</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div>
+  Muay Thai <i>✦</i> Kickboxen <i>✦</i> Fitness-Kickboxen <i>✦</i> Athletic Circle Fit <i>✦</i> Kampfzwerge <i>✦</i> Personal Training <i>✦</i> Thai Massage <i>✦</i>
+  Muay Thai <i>✦</i> Kickboxen <i>✦</i> Fitness-Kickboxen <i>✦</i> Athletic Circle Fit <i>✦</i> Kampfzwerge <i>✦</i> Personal Training <i>✦</i> Thai Massage <i>✦</i>
+</div></div>
+
+<!-- KURSE -->
+<section id="kurse">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><p class="eyebrow">Unsere Kurse</p><h2>Jeder so,<br>wie er kann.</h2></div>
+      <p class="lead">Du glaubst, du bist nicht fit genug? Wir zeigen dir, dass du es sein kannst. Ob Vollkontakt, reines Fitness-Training oder der erste Kurs für dein Kind: Bei uns findest du das passende Training.</p>
+    </div>
+    <div class="courses">
+      <article class="course big reveal">
+        <figure><img src="img/pratzentraining.jpg" alt="Muay Thai Pratzentraining im Sugrib Gym" loading="lazy"></figure>
+        <div class="body">
+          <span class="tag blue">Anfänger &amp; Wettkämpfer</span>
+          <h3>Muay Thai</h3>
+          <p>Thailands Nationalsport, entwickelt aus der Kriegskunst Muay Boran und eine der effektivsten Kampfkünste der Welt. Trainiert werden Schläge, Tritte, Knie- und Ellenbogentechniken, Clinch und Würfe, im Sparring mit Schutzausrüstung.</p>
+          <div class="chips"><span>Kondition</span><span>Kraftausdauer</span><span>Beweglichkeit</span><span>Gewichtsabnahme</span><span>Selbstvertrauen</span></div>
+          <p class="when">Mo · Di · Do 19:00 &nbsp;|&nbsp; Fr 18:00</p>
+        </div>
+      </article>
+      <article class="course big reveal">
+        <figure><img src="img/gym-halle.jpg" alt="Trainingshalle im Sugrib Gym" loading="lazy" style="object-position:center 60%"></figure>
+        <div class="body">
+          <span class="tag">Selbstverteidigung</span>
+          <h3>Kickboxen</h3>
+          <p>Klassisches Kickboxen, also eine Mischung aus Boxen und Karate. Das Richtige für alle, die pures Kickboxen suchen und auf Clinch, Ellenbogen und Knie verzichten möchten.</p>
+          <div class="chips"><span>Fitness</span><span>Disziplin</span><span>Fairness &amp; Respekt</span><span>Selbstvertrauen</span></div>
+          <p class="when">Mo · Di · Do 18:00</p>
+        </div>
+      </article>
+      <article class="course reveal">
+        <figure><img src="img/pratzen-detail.jpg" alt="Pratzen und Springseil" loading="lazy"></figure>
+        <div class="body">
+          <span class="tag gold">Ohne Körperkontakt</span>
+          <h3>Fitness-Kickboxen</h3>
+          <p>Kondition, Fitness und Kampfsportelemente. Alle Techniken gehen nur auf Schlagpolster. Ideal zum Dampfablassen, für den Stressabbau und zum Abnehmen, für Frauen und Männer.</p>
+          <div class="chips"><span>Ganzkörper</span><span>Fettabbau</span><span>Mobilität</span></div>
+          <p class="when">Mi 19:00 · Fr 19:00</p>
+        </div>
+      </article>
+      <article class="course reveal">
+        <figure><img src="img/athletic-circle-fit.jpg" alt="Athletic Circle Fit Zirkeltraining" loading="lazy"></figure>
+        <div class="body">
+          <span class="tag gold">Functional Fitness</span>
+          <h3>Athletic Circle Fit</h3>
+          <p>Ein schweißtreibendes HIT/HIIT-Workout mit Kettlebells, Ropes, TRX, Tubes, Hanteln, Medizinbällen und dem eigenen Körpergewicht.</p>
+          <div class="chips"><span>Kraft</span><span>Ausdauer</span><span>Körperform</span></div>
+          <p class="when">Mi 18:00 · Fr 19:00</p>
+        </div>
+      </article>
+      <article class="course reveal">
+        <figure><img src="img/kampfzwerge.jpg" alt="Kinder beim Muay Thai Training" loading="lazy"></figure>
+        <div class="body">
+          <span class="tag green">6–12 Jahre</span>
+          <h3>Kampfzwerge</h3>
+          <p>Muay Thai für Kinder: Thaiboxen, Selbstverteidigung und richtiges Fallen. Die Kinder trainieren Respekt, Disziplin und Selbstvertrauen. Jungs und Mädels können jederzeit einsteigen.</p>
+          <div class="chips"><span>Konzentration</span><span>Koordination</span><span>Fallschule</span></div>
+          <p class="when">Di · Mi · Do 16:15</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- KURSPLAN -->
+<section id="kursplan">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><p class="eyebrow">Gültig ab 1. Juni 2026</p><h2>Kursplan</h2></div>
+      <div class="filters" id="filters" role="group" aria-label="Kurse filtern">
+        <button class="active" data-f="all">Alle</button>
+        <button data-f="muaythai">Muay Thai</button>
+        <button data-f="kickboxen">Kickboxen</button>
+        <button data-f="fitness">Fitness</button>
+        <button data-f="kids">Kids</button>
+      </div>
+    </div>
+    <div class="plan reveal" id="plan"></div>
+    <div class="plan-note">
+      <div class="legend">
+        <span style="--c:#3c96ff">Muay Thai</span><span style="--c:var(--red)">Kickboxen</span><span style="--c:#f1d33c">Fitness</span><span style="--c:#70c85a">Kids</span>
+      </div>
+      <p>Tagsüber, Mo–Fr: <b style="color:var(--bone)">Personal Training &amp; Thai-Massagen</b> nach Vereinbarung.</p>
+    </div>
+  </div>
+</section>
+
+<!-- KIDS -->
+<section id="kids">
+  <div class="wrap kids-grid">
+    <div class="kids-photos reveal">
+      <img src="img/kids-medaillen.jpg" alt="Kinder mit Medaillen bei den Muay Thai Games" loading="lazy">
+      <img src="img/muay-thai-games.jpg" alt="Muay Thai Games für Kinder in Kaufbeuren" loading="lazy">
+      <img src="img/kampfzwerge.jpg" alt="Kampfzwerge beim Training" loading="lazy">
+    </div>
+    <div class="reveal">
+      <p class="eyebrow" style="color:#93dc7d">Für Kinder &amp; Eltern</p>
+      <h2>Starke Kinder.<br>Werkzeuge fürs Leben.</h2>
+      <p class="lead" style="margin-top:18px">Kinder mit Selbstbewusstsein werden deutlich seltener Opfer von Hänseleien oder Mobbing. Bei uns lernen sie, sich zu behaupten, sich zu konzentrieren und mit Ehrgeiz und Disziplin viel zu erreichen.</p>
+      <div class="programs">
+        <div class="program">
+          <div class="age">4–6<small>Jahre</small></div>
+          <div><h3>Kampfkatzen-Kurs</h3><p>Grund- und Aufbaukurs: In 10 Kursstunden lernen die Kinder spielerisch Grundelemente aus verschiedenen Kampfsportarten. Jede Stunde beginnt mit einer Geschichte der kleinen Katze „Gimmli“.</p><p class="when">Termine des nächsten Kurses auf Anfrage</p></div>
+        </div>
+        <div class="program">
+          <div class="age">Kita<small>bis 1. Klasse</small></div>
+          <div><h3>Helden mit Herz</h3><p>Werteorientiertes Kampfkunst-Training. Die Kinder üben den Umgang in der Gruppe, das richtige Fallen, das Verhalten in Konfliktsituationen und auch mal „Nein“ zu sagen.</p><p class="when">Donnerstags 17:00 Uhr</p></div>
+        </div>
+        <div class="program">
+          <div class="age">6–12<small>Jahre</small></div>
+          <div><h3>Kampfzwerge Muay Thai</h3><p>Gemischte Gruppen, in die man jederzeit einsteigen kann. Trainiert werden Konzentration, Koordination, Fitness, Fallschule und der Umgang mit Emotionen.</p><p class="when">Di · Mi · Do 16:15 Uhr</p></div>
+        </div>
+      </div>
+      <div class="partner"><img src="img/logo-skt.jpg" alt="Sozialkompetenztraining B&amp;L Logo" loading="lazy"><p>Sozialkompetenztraining <b style="color:var(--bone)">SKT Brand &amp; Lang</b>, lizenzierter Partner des <a href="https://www.kampfkatzen.com/partner/markus-lang/" target="_blank" rel="noopener">Kampfkatzen-Konzepts</a>. Kindergärten und Schulen sind herzlich willkommen.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COACH -->
+<section id="coach">
+  <div class="wrap coach">
+    <div class="coach-img reveal">
+      <img src="img/coach-markus-lang.jpg" alt="Headcoach Markus Lang" loading="lazy">
+      <div class="badge"><b>30+</b>Jahre<br>Kampfsport</div>
+    </div>
+    <div class="reveal">
+      <p class="eyebrow">Headcoach</p>
+      <h2>Markus Lang</h2>
+      <p class="lead">Kämpfer, Trainer, Kampfrichter. Und Schüler des thailändischen Großmeisters Amnat Pooksrisuk.</p>
+      <div class="story">
+        <p>Mit sechs Jahren fing Markus mit Judo an und wurde später schwäbischer Meister und Kadermitglied. Auf der Suche nach einem Vollkontaktsport, bei dem der ganze Körper zum Einsatz kommt, fand er mit 18 Jahren zum Muay Thai.</p>
+        <p>Seine Trainerlizenz erwarb er am Bundesleistungszentrum in Rommerskirchen unter Bundestrainer Detlef Thürnau. Dort lernte er 2006 Großmeister Amnat Pooksrisuk kennen, der ihn nach Bangkok einlud, um bei ihm Muay Boran zu lernen. 2010 trat er mit ihm bei einer UNESCO-Gala in Bangkok auf, 2013 legte er den 11. Khan im Muay Boran Navarach ab.</p>
+      </div>
+      <div class="tabs" role="tablist">
+        <button class="active" data-tab="t1" role="tab">Eigene Erfolge</button>
+        <button data-tab="t2" role="tab">Erfolge der Schüler</button>
+        <button data-tab="t3" role="tab">Lizenzen</button>
+      </div>
+      <ul class="tabpanel active" id="t1">
+        <li><span>2017</span>Coach der Nationalmannschaft bei der IFMA-EM in Paris</li>
+        <li><span>2017</span>Bayerischer Meister Muay Thai Elite-Klasse + Pokal für den besten Techniker</li>
+        <li><span>2013</span>11. Khan Muay Boran Navarach</li>
+        <li><span>2001</span>Internationaler Deutscher Meister Muay Thai</li>
+        <li><span>2000</span>Internationaler Deutscher Vizemeister Muay Thai</li>
+        <li><span>—</span>13. Khan Muay Thai IFMA/WMC · 1. Kyu Judo</li>
+      </ul>
+      <ul class="tabpanel" id="t2">
+        <li><span>EM</span>Vize-Europameister IFMA</li>
+        <li><span>WM</span>Top 10 bei weiteren EM und WM der IFMA und WAKO</li>
+        <li><span>K-1</span>World-Cup-Medaillen im K-1</li>
+        <li><span>DM</span>Deutsche Meister Pro Muay Thai</li>
+        <li><span>BM</span>Mehrere bayerische und deutsche Meister IFMA</li>
+        <li><span>Kader</span>Mehrere National- und Landeskaderathleten</li>
+      </ul>
+      <ul class="tabpanel" id="t3">
+        <li><span>K-1</span>Landestrainer Bayern K-1 (BAKU)</li>
+        <li><span>MTBD</span>B- und C-Lizenz Muay Thai · Khan-Prüfergremium</li>
+        <li><span>2008</span>Internationaler Kampfrichter MTBD/WMC und IFMA (national seit 2006)</li>
+        <li><span>BABV</span>C-Lizenz Leistungssport Boxen</li>
+        <li><span>Fit</span>B-Lizenz Fitness · Dr.-Gottlob-Masterworkshops (Wirbelsäule/Core, Hüfte/Bein/Arm)</li>
+        <li><span>Thai</span>Thai-Massage B-Lizenz (2007) und C-Lizenz (2006)</li>
+      </ul>
+      <div class="mini-gallery">
+        <figure><img src="img/unesco-gala-bangkok.jpg" alt="Markus Lang mit Großmeister Amnat Pooksrisuk in Bangkok" loading="lazy"><figcaption>Mit Großmeister Amnat Pooksrisuk, UNESCO-Gala Bangkok</figcaption></figure>
+        <figure><img src="img/khan-pruefung.jpg" alt="Khan-Prüfung Muay Boran Navarach" loading="lazy"><figcaption>Prüfung zum 11. Khan Muay Boran Navarach</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PT + MASSAGE -->
+<section id="personal" style="padding-top:0">
+  <div class="wrap duo">
+    <div class="panel reveal">
+      <img src="img/gym-halle.jpg" alt="" loading="lazy">
+      <div class="in">
+        <span class="tag">1:1 Betreuung</span>
+        <h3>Personal Training</h3>
+        <p style="color:#c9c4bb">Für mehr funktionelle Fitness, mentalen Fokus oder zur Wettkampfvorbereitung. Auch für alle, die beruflich eingespannt sind und ihre wenige Zeit optimal nutzen wollen.</p>
+        <ul><li>Individuelle Trainingspläne</li><li>Video-Analyse</li><li>Ernährungsberatung</li></ul>
+        <a href="#kontakt" class="btn btn-red" data-topic="Personal Training">Personal Training anfragen</a>
+      </div>
+    </div>
+    <div class="panel reveal">
+      <img src="img/unesco-gala-bangkok.jpg" alt="" loading="lazy" style="object-position:center 30%">
+      <div class="in">
+        <span class="tag gold">Lizenziert seit 2006</span>
+        <h3>Thai Massage</h3>
+        <p style="color:#c9c4bb">Traditionelle Thai-Massage zur Regeneration nach dem Training oder einfach zum Abschalten. Termin nach Absprache.</p>
+        <ul><li>60 Minuten: 75 €</li><li>Mit Wellpass: 20 Min. Check-in + 11 € Zuzahlung</li></ul>
+        <a href="#kontakt" class="btn btn-ghost" data-topic="Thai Massage">Massage buchen</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PREISE -->
+<section id="preise">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><p class="eyebrow">Mitgliedschaft</p><h2>Preise</h2></div>
+      <p class="lead">Faire Monatsbeiträge. „All in“ bedeutet: alle Kurse und 24/7-Zugang mit eigener Chipkarte.</p>
+    </div>
+    <div class="prices">
+      <div class="price hot reveal">
+        <h3>Erwachsene</h3><p class="sub">Monatsbeitrag</p>
+        <div class="row"><span>All in</span><b><small>ab</small> 64 €</b></div>
+        <div class="row"><span>Fitness-Kickboxen &amp; Functional Fitness</span><b><small>ab</small> 40 €</b></div>
+        <a href="#kontakt" class="btn btn-red" data-topic="Probetraining">Probetraining</a>
+      </div>
+      <div class="price reveal">
+        <h3>Jugendliche</h3><p class="sub">Monatsbeitrag</p>
+        <div class="row"><span>All in</span><b><small>ab</small> 49 €</b></div>
+        <div class="row"><span>Fitness-Kickboxen &amp; Functional Fitness</span><b><small>ab</small> 40 €</b></div>
+        <a href="#kontakt" class="btn btn-ghost" data-topic="Probetraining">Probetraining</a>
+      </div>
+      <div class="price reveal">
+        <h3>Kinder</h3><p class="sub">bis 12 Jahre · Monatsbeitrag</p>
+        <div class="row"><span>Kampfzwerge</span><b><small>ab</small> 40 €</b></div>
+        <a href="#kontakt" class="btn btn-ghost" data-topic="Kinderkurs">Kinderkurs anfragen</a>
+      </div>
+      <div class="price reveal">
+        <h3>Thai Massage</h3><p class="sub">Termin nach Absprache</p>
+        <div class="row"><span>60 Minuten</span><b>75 €</b></div>
+        <div class="row"><span>Wellpass Check-in, 20 Min.</span><b>+11 €</b></div>
+        <a href="#kontakt" class="btn btn-ghost" data-topic="Thai Massage">Termin anfragen</a>
+      </div>
+    </div>
+    <div class="price-note"><span><b>Wellpass</b>-Partner</span><span>Personal Training: Preis auf Anfrage</span></div>
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section id="videos">
+  <div class="wrap">
+    <div class="head reveal"><div><p class="eyebrow">Einblicke</p><h2>Sugrib in Action</h2></div></div>
+    <div class="videos">
+      <div class="yt reveal" data-id="z0BrMmGntyg" style="background-image:url(img/hero-kampf.jpg)"><div class="play"><i></i><b>Video abspielen</b><small>Beim Klick wird das Video von YouTube (youtube-nocookie.com) geladen. Dabei werden Daten an Google übertragen.</small></div></div>
+      <div class="yt reveal" data-id="PkzkGFE5CfA" style="background-image:url(img/athletic-circle-fit.jpg)"><div class="play"><i></i><b>Video abspielen</b><small>Beim Klick wird das Video von YouTube (youtube-nocookie.com) geladen. Dabei werden Daten an Google übertragen.</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt" style="background:var(--ink)">
+  <div class="wrap contact">
+    <div class="reveal">
+      <p class="eyebrow">Kontakt &amp; Anfahrt</p>
+      <h2>Komm vorbei.</h2>
+      <p class="lead" style="margin-top:18px">Der beste Weg, das Sugrib Gym kennenzulernen, ist ein Probetraining. Melde dich kurz an, wir finden den passenden Kurs für dich.</p>
+      <div class="info">
+        <a href="https://www.google.com/maps/dir/?api=1&destination=F%C3%BCssener+Str.+36,+87600+Kaufbeuren" target="_blank" rel="noopener">
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <span><small>Adresse · Route planen</small><b>Füssener Str. 36<br>87600 Kaufbeuren</b></span>
+        </a>
+        <a href="tel:+491712813760">
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+          <span><small>Telefon</small><b>0171 281 37 60</b></span>
+        </a>
+        <a href="mailto:sugribgym@yahoo.de">
+          <span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></span>
+          <span><small>E-Mail</small><b>sugribgym@yahoo.de</b></span>
+        </a>
+      </div>
+      <div class="downloads">
+        <b style="color:var(--bone)">Formulare</b><br>
+        Unter 18? Bitte bring die <a href="img/einverstaendniserklaerung-minderjaehrige.jpg" target="_blank">Einverständniserklärung</a> zum Probetraining mit.
+        Für Thai-Massagen: <a href="img/anamnesebogen-thai-massage.jpg" target="_blank">Anamnesebogen</a>.
+      </div>
+    </div>
+    <form id="form" class="reveal" action="kontakt.php" method="post" novalidate>
+      <h3>Anfrage senden</h3>
+      <div class="seg" id="topic">
+        <input type="radio" name="thema" id="tp1" value="Probetraining" checked><label for="tp1">Probetraining</label>
+        <input type="radio" name="thema" id="tp2" value="Kinderkurs"><label for="tp2">Kinderkurs</label>
+        <input type="radio" name="thema" id="tp3" value="Personal Training"><label for="tp3">Personal Training</label>
+        <input type="radio" name="thema" id="tp4" value="Thai Massage"><label for="tp4">Thai Massage</label>
+        <input type="radio" name="thema" id="tp5" value="Frage"><label for="tp5">Frage</label>
+      </div>
+      <div class="field"><label for="fn">Name *</label><input id="fn" name="name" required maxlength="100" autocomplete="name"></div>
+      <div class="two">
+        <div class="field"><label for="fe">E-Mail</label><input id="fe" name="email" type="email" maxlength="150" autocomplete="email"></div>
+        <div class="field"><label for="fp">Telefon</label><input id="fp" name="telefon" type="tel" maxlength="40" autocomplete="tel"></div>
+      </div>
+      <p class="hint" style="margin-top:-8px">Bitte E-Mail oder Telefon angeben, damit wir dich erreichen.</p>
+      <div class="field"><label for="fk">Interesse an</label>
+        <select id="fk" name="interesse"><option>Noch unsicher, bitte beraten</option><option>Muay Thai</option><option>Kickboxen</option><option>Fitness-Kickboxen</option><option>Athletic Circle Fit</option><option>Kampfzwerge (6–12 J.)</option><option>Helden mit Herz / Kampfkatzen (4–6 J.)</option></select></div>
+      <div class="field"><label for="fm">Nachricht</label><textarea id="fm" name="nachricht" rows="4" maxlength="3000" placeholder="z. B. Wunschtag fürs Probetraining, Vorerfahrung …"></textarea></div>
+      <div class="hp" aria-hidden="true"><label for="fw">Website</label><input id="fw" name="website" tabindex="-1" autocomplete="off"></div>
+      <input type="hidden" name="ts" id="fts">
+      <label class="consent"><input type="checkbox" name="datenschutz" value="ja" id="fc" required><span>Ich bin einverstanden, dass meine Angaben zur Beantwortung meiner Anfrage verwendet werden. Mehr dazu in der <a href="datenschutz.html" target="_blank">Datenschutzerklärung</a>. *</span></label>
+      <div class="form-msg" id="fmsg" role="status" aria-live="polite"></div>
+      <button class="btn btn-red" type="submit" id="fsubmit" style="justify-content:center">Anfrage senden →</button>
+      <p class="hint">Lieber direkt sprechen? <a href="tel:+491712813760">0171 281 37 60</a></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div style="display:flex;gap:14px;align-items:center"><img src="img/logo-badge.jpg" alt="" width="40" height="40" style="border-radius:50%"><span>© <span id="yr">2026</span> Muay Thai Sugrib Gym Allgäu · Markus Lang</span></div>
+    <nav><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a><a href="#kontakt">Kontakt</a></nav>
+  </div>
+</footer>
+
+<div class="sticky-cta" id="sticky">
+  <a href="tel:+491712813760" class="btn btn-ghost">Anrufen</a>
+  <a href="#kontakt" class="btn btn-red" data-topic="Probetraining">Probetraining</a>
+</div>
+
+<script>
+// Kursplan (gültig ab 1.6.2026)
+const PLAN = [
+  {d:"Montag",    s:[["18:00","Kick-Boxen","Anfänger / Basic","kickboxen"],["19:00","Muay Thai","Anfänger / Basic","muaythai"]]},
+  {d:"Dienstag",  s:[["16:15","Kampfzwerge","6–12 Jahre","kids"],["18:00","Kick-Boxen","","kickboxen"],["19:00","Muay Thai","","muaythai"]]},
+  {d:"Mittwoch",  s:[["16:15","Kampfzwerge","6–12 Jahre","kids"],["18:00","Athletic Circle Fit","","fitness"],["19:00","Fitness-Boxen","Pratze","fitness"]]},
+  {d:"Donnerstag",s:[["16:15","Kampfzwerge","6–12 Jahre","kids"],["17:00","Helden mit Herz","SKT · Kita & Vorschule","kids"],["18:00","Kick-Boxen","","kickboxen"],["19:00","Muay Thai & K-1","Sparring / Pratze","muaythai"]]},
+  {d:"Freitag",   s:[["18:00","Muay Thai","","muaythai"],["19:00","Athletic Fitness-Boxen","","fitness"]]}
+];
+const plan=document.getElementById('plan');
+const today=new Date().getDay(); // 1=Mo
+plan.innerHTML=PLAN.map((day,i)=>`<div class="day${today===i+1?' today':''}"><h4>${day.d}${today===i+1?'<small>HEUTE</small>':''}</h4>${
+  day.s.map(([t,n,e,c])=>`<div class="slot" data-cat="${c}"><time>${t} Uhr</time><b>${n}</b>${e?`<em>${e}</em>`:''}</div>`).join('')}</div>`).join('');
+document.getElementById('filters').addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b) return;
+  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('active',x===b));
+  const f=b.dataset.f;
+  plan.querySelectorAll('.slot').forEach(s=>s.classList.toggle('dim',f!=='all'&&s.dataset.cat!==f));
+});
+
+// Nav
+const nav=document.getElementById('nav'),burger=document.getElementById('burger'),sticky=document.getElementById('sticky');
+const onScroll=()=>{nav.classList.toggle('scrolled',scrollY>40);sticky.classList.toggle('show',scrollY>innerHeight*.8&&scrollY<document.getElementById('kontakt').offsetTop-innerHeight*.5)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+burger.onclick=()=>{const o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o)};
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+
+// Buttons that preselect the form topic
+document.querySelectorAll('[data-topic]').forEach(a=>a.addEventListener('click',()=>{
+  const r=document.querySelector(`#topic input[value="${a.dataset.topic}"]`); if(r) r.checked=true;
+}));
+
+// Tabs
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('active',x===b));
+  document.querySelectorAll('.tabpanel').forEach(p=>p.classList.toggle('active',p.id===b.dataset.tab));
+});
+
+// YouTube click-to-load (DSGVO)
+document.querySelectorAll('.yt').forEach(el=>el.addEventListener('click',()=>{
+  if(el.querySelector('iframe')) return;
+  el.insertAdjacentHTML('beforeend',`<iframe src="https://www.youtube-nocookie.com/embed/${el.dataset.id}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Sugrib Gym Video"></iframe>`);
+}));
+
+// Kontaktformular -> kontakt.php (per fetch, ohne Neuladen)
+const form=document.getElementById('form'),msg=document.getElementById('fmsg'),sendBtn=document.getElementById('fsubmit');
+document.getElementById('fts').value=Date.now();
+const showMsg=t=>{msg.textContent=t;msg.className='form-msg show bad'};
+form.addEventListener('change',e=>form.dispatchEvent(new Event('input')));
+form.addEventListener('input',e=>{const f=e.target.closest('.field,.consent');if(f)f.classList.remove('err');if(!form.querySelector('.err'))msg.className='form-msg'});
+form.addEventListener('submit',async e=>{
+  e.preventDefault();
+  msg.className='form-msg';
+  const $=id=>document.getElementById(id), errs=[];
+  const mark=(el,cond,text)=>{if(cond){el.closest('.field,.consent').classList.add('err');errs.push([el,text])}};
+  mark($('fn'),!$('fn').value.trim(),'Bitte gib deinen Namen an.');
+  const em=$('fe').value.trim(), tel=$('fp').value.trim();
+  if(!em&&!tel){mark($('fe'),true,'Bitte gib eine E-Mail-Adresse oder Telefonnummer an.');$('fp').closest('.field').classList.add('err')}
+  else mark($('fe'),em&&!$('fe').checkValidity(),'Die E-Mail-Adresse sieht nicht richtig aus.');
+  mark($('fc'),!$('fc').checked,'Bitte stimme der Datenschutzerklärung zu.');
+  if(errs.length){showMsg(errs[0][1]);errs[0][0].focus();return}
+  sendBtn.disabled=true;sendBtn.textContent='Wird gesendet …';
+  try{
+    const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}});
+    const data=await r.json().catch(()=>({}));
+    if(!r.ok||!data.ok) throw new Error(data.message||'Senden fehlgeschlagen.');
+    form.innerHTML=`<div class="form-done"><div class="check">✓</div><h3>Danke, deine Anfrage ist da!</h3><p id="fdone"></p><p>Dringend? Ruf einfach an: <a href="tel:+491712813760">0171 281 37 60</a></p></div>`;
+    document.getElementById('fdone').textContent=data.message;
+    form.scrollIntoView({behavior:'smooth',block:'center'});
+  }catch(err){
+    showMsg((err.message||'Senden fehlgeschlagen.')+' Du erreichst uns auch unter 0171 281 37 60 oder sugribgym@yahoo.de.');
+    sendBtn.disabled=false;sendBtn.textContent='Erneut senden →';
+  }
+});
+
+// Reveal on scroll + hero parallax
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const hb=document.getElementById('heroBg');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches) addEventListener('scroll',()=>{if(scrollY<innerHeight) hb.style.transform=`scale(1.05) translateY(${scrollY*.25}px)`},{passive:true});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
