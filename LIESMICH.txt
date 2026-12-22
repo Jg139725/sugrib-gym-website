@@ -1,14 +1,21 @@
 SUGRIB GYM – NEUE WEBSEITE
 ==========================
 
-Hochladen
----------
+GitHub Pages (aktuell)
+----------------------
+Auf GitHub: Settings -> Pages -> Source "Deploy from a branch", Branch main, Ordner / (root).
+Das Formular läuft dort über FormSubmit. Bei der ersten Anfrage kommt eine
+Bestätigungs-Mail an sugribgym@yahoo.de: einmal "Activate Form" klicken.
+
+Hochladen auf eigenen Webspace
+------------------------------
 Den kompletten Ordner auf einen Webspace MIT PHP hochladen
 (z. B. IONOS, Strato, all-inkl, Hetzner Webhosting; einfache Pakete reichen).
 Reine Baukästen wie Jimdo, Wix oder GitHub Pages führen kein PHP aus.
 
 Kontaktformular einrichten (kontakt.php)
 ----------------------------------------
+In index.html FORM_ENDPOINT auf 'kontakt.php' setzen.
 Oben in kontakt.php stehen die Einstellungen:
 
   EMPFAENGER  – wohin die Anfragen gehen (jetzt: sugribgym@yahoo.de)

@@ -668,7 +668,13 @@ document.querySelectorAll('.yt').forEach(el=>el.addEventListener('click',()=>{
   el.insertAdjacentHTML('beforeend',`<iframe src="https://www.youtube-nocookie.com/embed/${el.dataset.id}?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Sugrib Gym Video"></iframe>`);
 }));
 
-// Kontaktformular -> kontakt.php (per fetch, ohne Neuladen)
+// ===== Kontaktformular =====
+// GitHub Pages kann kein PHP ausführen, deshalb geht das Formular dort über FormSubmit (formsubmit.co).
+// Die allererste Anfrage löst eine Bestätigungs-Mail an sugribgym@yahoo.de aus: dort einmal auf
+// "Activate Form" klicken, danach kommen alle Anfragen an.
+// Auf einem Webspace mit PHP stattdessen eintragen: const FORM_ENDPOINT = 'kontakt.php';
+const FORM_ENDPOINT = 'https://formsubmit.co/ajax/sugribgym@yahoo.de';
+const USES_PHP = FORM_ENDPOINT.endsWith('.php');
 const form=document.getElementById('form'),msg=document.getElementById('fmsg'),sendBtn=document.getElementById('fsubmit');
 document.getElementById('fts').value=Date.now();
 const showMsg=t=>{msg.textContent=t;msg.className='form-msg show bad'};
@@ -687,9 +693,18 @@ form.addEventListener('submit',async e=>{
   if(errs.length){showMsg(errs[0][1]);errs[0][0].focus();return}
   sendBtn.disabled=true;sendBtn.textContent='Wird gesendet …';
   try{
-    const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}});
+    const fd=new FormData(form);
+    if(!USES_PHP){ // Felder für FormSubmit aufbereiten
+      fd.set('_subject','[Webseite] '+fd.get('thema')+' – '+fd.get('name'));
+      fd.set('_template','table'); fd.set('_captcha','false');
+      fd.set('_honey',fd.get('website')||''); fd.delete('website'); fd.delete('ts');
+      if(!fd.get('email')) fd.delete('email');
+    }
+    const r=await fetch(FORM_ENDPOINT,{method:'POST',body:fd,headers:{'Accept':'application/json'}});
     const data=await r.json().catch(()=>({}));
-    if(!r.ok||!data.ok) throw new Error(data.message||'Senden fehlgeschlagen.');
+    const ok=r.ok&&(data.ok===true||data.success===true||data.success==='true');
+    if(!ok) throw new Error(USES_PHP&&data.message?data.message:'Senden fehlgeschlagen.');
+    if(!USES_PHP) data.message='Wir haben deine Nachricht erhalten und melden uns so schnell wie möglich bei dir.';
     form.innerHTML=`<div class="form-done"><div class="check">✓</div><h3>Danke, deine Anfrage ist da!</h3><p id="fdone"></p><p>Dringend? Ruf einfach an: <a href="tel:+491712813760">0171 281 37 60</a></p></div>`;
     document.getElementById('fdone').textContent=data.message;
     form.scrollIntoView({behavior:'smooth',block:'center'});

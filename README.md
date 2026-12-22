@@ -25,12 +25,19 @@ Dann <http://localhost:8000> öffnen. Ohne PHP lässt sich `index.html` auch dir
 
 ## Veröffentlichen
 
-Das Kontaktformular braucht einen Webspace **mit PHP** (z. B. IONOS, Strato, all-inkl). Dort den kompletten Ordner hochladen und in `kontakt.php` die Absenderadresse (`ABSENDER`) auf eine Adresse der eigenen Domain setzen.
+### GitHub Pages (aktuell)
 
-GitHub Pages führt kein PHP aus. Dort läuft die Seite, das Formular aber nicht, solange es nicht auf einen Formular-Dienst umgestellt wird.
+Die Seite ist für GitHub Pages vorbereitet: **Settings → Pages → Source: „Deploy from a branch“, Branch `main`, Ordner `/ (root)`**. Danach ist sie unter <https://jg139725.github.io/sugrib-gym-website/> erreichbar.
+
+Das Kontaktformular läuft dort über [FormSubmit](https://formsubmit.co), weil Pages kein PHP ausführt. Die **erste** Anfrage schickt eine Bestätigungs-Mail an `sugribgym@yahoo.de`. Dort einmal auf „Activate Form“ klicken, danach kommen alle Anfragen an.
+
+### Eigener Webspace mit PHP
+
+Wer später auf einen Webspace mit PHP umzieht (z. B. IONOS, Strato, all-inkl): In `index.html` `FORM_ENDPOINT` auf `'kontakt.php'` setzen und in `kontakt.php` die Absenderadresse (`ABSENDER`) auf eine Adresse der eigenen Domain setzen. Dann läuft das Formular ohne Drittanbieter.
 
 ## Vor dem Livegang
 
 - [ ] Datenschutzerklärung in `datenschutz.html` einfügen
-- [ ] Absenderadresse in `kontakt.php` anlegen und Testanfrage schicken
-- [ ] Domain `muaythai-sugrib.de` auf den neuen Webspace umstellen
+- [ ] GitHub Pages einschalten (siehe oben)
+- [ ] Testanfrage schicken und FormSubmit per Mail aktivieren
+- [ ] Optional: Domain `muaythai-sugrib.de` auf GitHub Pages oder den neuen Webspace umstellen
